@@ -29,7 +29,7 @@ flowchart LR
 
 ## Roteiro
 
-- [ ] Repositório e ingestão dos dados
+- ✅ Repositório e ingestão dos dados
 - [ ] Limpeza e modelagem em esquema estrela
 - [ ] Testes de qualidade
 - [ ] Análises em SQL
